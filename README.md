@@ -5,13 +5,15 @@
 We prove R. H. Hardin's empirical recurrence in OEIS A229691, revision 2, name and first formula, 27 September 2013, for every height n ≥ 8 in the five-column strip with exactly two monochromatic horizontal or antidiagonal bonds. The recurrence fails at height seven, gives Mathar's generating function, and has minimal eventual order six over the rationals. The same boundary transfer proves the neighbouring recurrences at widths three, four, six and seven, and a path count corrects the sequence index for the two-column strip.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24873302](https://doi.org/10.5281/zenodo.24873302)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24873301](https://doi.org/10.5281/zenodo.24873301)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [hardin229691](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin229691?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Hardin's recurrences for three-colour strips with two defects. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin229691?version=2
+Haobo Ma, Wenlin Zhang (2026). Hardin's recurrences for three-colour strips with two defects. Mathesis, version 2. https://doi.org/10.5281/zenodo.24873302
 
 ## Statement progress
 
