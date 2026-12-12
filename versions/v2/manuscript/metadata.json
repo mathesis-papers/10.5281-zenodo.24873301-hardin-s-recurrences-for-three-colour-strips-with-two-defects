@@ -1,0 +1,15 @@
+{
+  "id": "hardin229691",
+  "revision": 2,
+  "problem_ids": ["hardin229691", "hardin229692"],
+  "topic": "Hardin's empirical recurrences for canonical three-colourings with exactly two defects",
+  "title": "Hardin's recurrences for three-colour strips with two defects",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We prove R. H. Hardin's empirical recurrence in OEIS A229691, revision 2, name and first formula, 27 September 2013, for every height n ≥ 8 in the five-column strip with exactly two monochromatic horizontal or antidiagonal bonds. The recurrence fails at height seven, gives Mathar's generating function, and has minimal eventual order six over the rationals. The same boundary transfer proves the neighbouring recurrences at widths three, four, six and seven, and a path count corrects the sequence index for the two-column strip.",
+  "summary": "The Lean declarations HardinA229691Strip.result and HardinA229692Strip.result prove the width-five and width-six recurrences from heights eight and twelve, respectively. Written transfer and path arguments, together with finite integer and rational calculations, give the other recurrences, sharp starting indices, generating functions and minimal orders.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/127baeda7738381906645b487166e5b586186943/D5/S3/StatisticalMechanics/Potts/StripDefects/HardinA229691Strip.lean#L108"
+}
